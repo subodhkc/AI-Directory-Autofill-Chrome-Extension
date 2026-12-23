@@ -3761,6 +3761,17 @@
       "notes": ""
     },
     {
+      "name": "Stepthrough AI Tools Directory",
+      "submit_url": "https://ynteractive.com/content/ai-tools/submit",
+      "category": "AI Directories",
+      "lang": "en",
+      "dr": 15,
+      "monthly_traffic": "",
+      "pricing": "Free",
+      "status": "alive",
+      "notes": "No account or CAPTCHA; reviewed listings get a dofollow link. Free no-key submit API and MCP server: https://ynteractive.com/llms.txt"
+    },
+    {
       "name": "riseofmachine",
       "submit_url": "https://docs.google.com/forms/d/e/1FAIpQLSf_bdfoMR7WkMfqWa4zDfBIFrYhz12lQCBWQHFlZ9UewHhzgg/viewform",
       "category": "AI Directories",
