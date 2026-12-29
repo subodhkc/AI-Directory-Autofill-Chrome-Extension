@@ -1,6 +1,6 @@
 {
   "meta": {
-    "name": "Submit Agent — Target Sites",
+    "name": "Submit Agent \u2014 Target Sites",
     "description": "Curated list of directories and platforms for AI product submissions.",
     "last_updated": "2026-04-03",
     "total_sites": 385,
@@ -29,7 +29,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "发布高质量内容获取外链"
+      "notes": "\u53d1\u5e03\u9ad8\u8d28\u91cf\u5185\u5bb9\u83b7\u53d6\u5916\u94fe"
     },
     {
       "name": "Issuu",
@@ -40,7 +40,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "文档分享平台,上传融资路演 PPT、产品指南等,在描述中添加官网链接"
+      "notes": "\u6587\u6863\u5206\u4eab\u5e73\u53f0,\u4e0a\u4f20\u878d\u8d44\u8def\u6f14 PPT\u3001\u4ea7\u54c1\u6307\u5357\u7b49,\u5728\u63cf\u8ff0\u4e2d\u6dfb\u52a0\u5b98\u7f51\u94fe\u63a5"
     },
     {
       "name": "Behance",
@@ -51,7 +51,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "设计作品集平台,创建作品集展示产品设计"
+      "notes": "\u8bbe\u8ba1\u4f5c\u54c1\u96c6\u5e73\u53f0,\u521b\u5efa\u4f5c\u54c1\u96c6\u5c55\u793a\u4ea7\u54c1\u8bbe\u8ba1"
     },
     {
       "name": "BasedTools",
@@ -60,7 +60,7 @@
       "lang": "en",
       "dr": 93,
       "monthly_traffic": "22000",
-      "pricing": "Paid — $59.00",
+      "pricing": "Paid \u2014 $59.00",
       "status": "alive",
       "notes": ""
     },
@@ -84,7 +84,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "创建免费账户,添加组织资料,完整填写融资信息、创始人、公司描述和官网网址,网站字段传递 dofollow 链接"
+      "notes": "\u521b\u5efa\u514d\u8d39\u8d26\u6237,\u6dfb\u52a0\u7ec4\u7ec7\u8d44\u6599,\u5b8c\u6574\u586b\u5199\u878d\u8d44\u4fe1\u606f\u3001\u521b\u59cb\u4eba\u3001\u516c\u53f8\u63cf\u8ff0\u548c\u5b98\u7f51\u7f51\u5740,\u7f51\u7ad9\u5b57\u6bb5\u4f20\u9012 dofollow \u94fe\u63a5"
     },
     {
       "name": "Product Hunt",
@@ -95,7 +95,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "在平台上发布产品,获取高质量外链"
+      "notes": "\u5728\u5e73\u53f0\u4e0a\u53d1\u5e03\u4ea7\u54c1,\u83b7\u53d6\u9ad8\u8d28\u91cf\u5916\u94fe"
     },
     {
       "name": "G2",
@@ -106,7 +106,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "提交公司产品评论和资料"
+      "notes": "\u63d0\u4ea4\u516c\u53f8\u4ea7\u54c1\u8bc4\u8bba\u548c\u8d44\u6599"
     },
     {
       "name": "Disqus",
@@ -117,7 +117,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "评论系统,用真实姓名和网站完善资料参与讨论"
+      "notes": "\u8bc4\u8bba\u7cfb\u7edf,\u7528\u771f\u5b9e\u59d3\u540d\u548c\u7f51\u7ad9\u5b8c\u5584\u8d44\u6599\u53c2\u4e0e\u8ba8\u8bba"
     },
     {
       "name": "Provenexpert",
@@ -128,7 +128,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "dofollow 反向链接 在provenexpert上创建一个帐户，完善公司信息，并将您的网站添加到个人资料中。"
+      "notes": "dofollow \u53cd\u5411\u94fe\u63a5 \u5728provenexpert\u4e0a\u521b\u5efa\u4e00\u4e2a\u5e10\u6237\uff0c\u5b8c\u5584\u516c\u53f8\u4fe1\u606f\uff0c\u5e76\u5c06\u60a8\u7684\u7f51\u7ad9\u6dfb\u52a0\u5230\u4e2a\u4eba\u8d44\u6599\u4e2d\u3002"
     },
     {
       "name": "AI Infinity",
@@ -150,7 +150,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "添加产品到平台获取外链"
+      "notes": "\u6dfb\u52a0\u4ea7\u54c1\u5230\u5e73\u53f0\u83b7\u53d6\u5916\u94fe"
     },
     {
       "name": "Startup88",
@@ -172,7 +172,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "开发者社区,发布技术文章获取外链"
+      "notes": "\u5f00\u53d1\u8005\u793e\u533a,\u53d1\u5e03\u6280\u672f\u6587\u7ae0\u83b7\u53d6\u5916\u94fe"
     },
     {
       "name": "FinancesOnline",
@@ -216,7 +216,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "开源项目托管平台"
+      "notes": "\u5f00\u6e90\u9879\u76ee\u6258\u7ba1\u5e73\u53f0"
     },
     {
       "name": "Muck Rack",
@@ -227,7 +227,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "PR 和媒体关系平台"
+      "notes": "PR \u548c\u5a92\u4f53\u5173\u7cfb\u5e73\u53f0"
     },
     {
       "name": "Wellfound/AngelList",
@@ -238,7 +238,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "初创企业资料平台"
+      "notes": "\u521d\u521b\u4f01\u4e1a\u8d44\u6599\u5e73\u53f0"
     },
     {
       "name": "F6S",
@@ -249,7 +249,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "初创企业平台,完善详细描述、创始团队、产品详情和网站链接"
+      "notes": "\u521d\u521b\u4f01\u4e1a\u5e73\u53f0,\u5b8c\u5584\u8be6\u7ec6\u63cf\u8ff0\u3001\u521b\u59cb\u56e2\u961f\u3001\u4ea7\u54c1\u8be6\u60c5\u548c\u7f51\u7ad9\u94fe\u63a5"
     },
     {
       "name": "AppSumo",
@@ -357,7 +357,7 @@
       "lang": "en",
       "dr": 74,
       "monthly_traffic": "3.2M",
-      "pricing": "Paid — $347",
+      "pricing": "Paid \u2014 $347",
       "status": "alive",
       "notes": ""
     },
@@ -379,7 +379,7 @@
       "lang": "en",
       "dr": 72,
       "monthly_traffic": "2.7M",
-      "pricing": "Paid — Basic Listing $299, Featured Listing $599",
+      "pricing": "Paid \u2014 Basic Listing $299, Featured Listing $599",
       "status": "alive",
       "notes": ""
     },
@@ -478,7 +478,7 @@
       "lang": "en",
       "dr": 63,
       "monthly_traffic": "70K",
-      "pricing": "Paid — $29",
+      "pricing": "Paid \u2014 $29",
       "status": "alive",
       "notes": ""
     },
@@ -500,7 +500,7 @@
       "lang": "en",
       "dr": 61,
       "monthly_traffic": "25K",
-      "pricing": "Paid — $59",
+      "pricing": "Paid \u2014 $59",
       "status": "alive",
       "notes": ""
     },
@@ -643,7 +643,7 @@
       "lang": "en",
       "dr": 48,
       "monthly_traffic": "260K",
-      "pricing": "Paid — $69",
+      "pricing": "Paid \u2014 $69",
       "status": "alive",
       "notes": ""
     },
@@ -731,7 +731,7 @@
       "lang": "en",
       "dr": 44,
       "monthly_traffic": "42100",
-      "pricing": "Paid — Get Featured Traffic Forever $49, Boost - 7 Days $99, Boost - 30 Days $199",
+      "pricing": "Paid \u2014 Get Featured Traffic Forever $49, Boost - 7 Days $99, Boost - 30 Days $199",
       "status": "alive",
       "notes": ""
     },
@@ -742,7 +742,7 @@
       "lang": "en",
       "dr": 43,
       "monthly_traffic": "500K",
-      "pricing": "Paid — $30",
+      "pricing": "Paid \u2014 $30",
       "status": "alive",
       "notes": ""
     },
@@ -753,7 +753,7 @@
       "lang": "en",
       "dr": 42,
       "monthly_traffic": "",
-      "pricing": "Paid — Basic Plan List Your Tool",
+      "pricing": "Paid \u2014 Basic Plan List Your Tool",
       "status": "alive",
       "notes": ""
     },
@@ -786,7 +786,7 @@
       "lang": "en",
       "dr": 40,
       "monthly_traffic": "23000",
-      "pricing": "Paid — $ 9.99",
+      "pricing": "Paid \u2014 $ 9.99",
       "status": "alive",
       "notes": ""
     },
@@ -874,7 +874,7 @@
       "lang": "en",
       "dr": 38,
       "monthly_traffic": "584K",
-      "pricing": "Paid — Fast Listing $79, Verified Listing  $279, Featured $399",
+      "pricing": "Paid \u2014 Fast Listing $79, Verified Listing\u00a0 $279, Featured $399",
       "status": "alive",
       "notes": ""
     },
@@ -1017,7 +1017,7 @@
       "lang": "en",
       "dr": 31,
       "monthly_traffic": "10K",
-      "pricing": "Paid — $49",
+      "pricing": "Paid \u2014 $49",
       "status": "alive",
       "notes": ""
     },
@@ -1028,7 +1028,7 @@
       "lang": "en",
       "dr": 31,
       "monthly_traffic": "36K",
-      "pricing": "Paid — Get featured in newsletter - $19 $39, Premium product - $39 $59, Submission to 50+ directories - $99 $149",
+      "pricing": "Paid \u2014 Get featured in newsletter - $19\u00a0$39, Premium product - $39\u00a0$59, Submission to 50+ directories - $99\u00a0$149",
       "status": "alive",
       "notes": ""
     },
@@ -1061,7 +1061,7 @@
       "lang": "en",
       "dr": 30,
       "monthly_traffic": "10K",
-      "pricing": "Paid — $1 $5.99/month, $59.99 $69.99/year",
+      "pricing": "Paid \u2014 $1 $5.99/month, $59.99 $69.99/year",
       "status": "alive",
       "notes": ""
     },
@@ -1105,7 +1105,7 @@
       "lang": "en",
       "dr": 27,
       "monthly_traffic": "45K",
-      "pricing": "Paid — Pro Listing (lifetime) : $30, Pro Listing (lifetime) + Boost (14 days) : $70",
+      "pricing": "Paid \u2014 Pro Listing (lifetime) : $30, Pro Listing (lifetime) + Boost (14 days) : $70",
       "status": "alive",
       "notes": ""
     },
@@ -1116,7 +1116,7 @@
       "lang": "en",
       "dr": 27,
       "monthly_traffic": "91K",
-      "pricing": "Paid — $97",
+      "pricing": "Paid \u2014 $97",
       "status": "alive",
       "notes": ""
     },
@@ -1248,7 +1248,7 @@
       "lang": "en",
       "dr": 25,
       "monthly_traffic": "",
-      "pricing": "Paid — Basic $2.99, Professional",
+      "pricing": "Paid \u2014 Basic $2.99, Professional",
       "status": "alive",
       "notes": ""
     },
@@ -1259,7 +1259,7 @@
       "lang": "en",
       "dr": 24,
       "monthly_traffic": "31K",
-      "pricing": "Paid — $9 per month, $29 per month, $99 per month",
+      "pricing": "Paid \u2014 $9 per month, $29 per month, $99 per month",
       "status": "alive",
       "notes": ""
     },
@@ -1325,7 +1325,7 @@
       "lang": "en",
       "dr": 22,
       "monthly_traffic": "26000",
-      "pricing": "Paid — $59 USD",
+      "pricing": "Paid \u2014 $59 USD",
       "status": "alive",
       "notes": ""
     },
@@ -1413,7 +1413,7 @@
       "lang": "en",
       "dr": 18,
       "monthly_traffic": "7K",
-      "pricing": "Paid — Standard $75, Featured $200",
+      "pricing": "Paid \u2014 Standard $75, Featured $200",
       "status": "alive",
       "notes": ""
     },
@@ -1424,7 +1424,7 @@
       "lang": "en",
       "dr": 17,
       "monthly_traffic": "84.7K",
-      "pricing": "Paid — $19.99",
+      "pricing": "Paid \u2014 $19.99",
       "status": "alive",
       "notes": ""
     },
@@ -1457,7 +1457,7 @@
       "lang": "en",
       "dr": 16,
       "monthly_traffic": "90",
-      "pricing": "Paid — 29,99 €",
+      "pricing": "Paid \u2014 29,99 \u20ac",
       "status": "alive",
       "notes": ""
     },
@@ -1501,7 +1501,7 @@
       "lang": "en",
       "dr": 15,
       "monthly_traffic": "5K",
-      "pricing": "Paid — €100, €500",
+      "pricing": "Paid \u2014 \u20ac100, \u20ac500",
       "status": "alive",
       "notes": ""
     },
@@ -1611,7 +1611,7 @@
       "lang": "en",
       "dr": 11,
       "monthly_traffic": "6000",
-      "pricing": "Paid — Standard Package: $450.00, Plus Package: $650.00, Premium Package: $750.00",
+      "pricing": "Paid \u2014 Standard Package: $450.00, Plus Package: $650.00, Premium Package: $750.00",
       "status": "alive",
       "notes": ""
     },
@@ -1710,7 +1710,7 @@
       "lang": "en",
       "dr": 9,
       "monthly_traffic": "24K",
-      "pricing": "Paid — $7.99",
+      "pricing": "Paid \u2014 $7.99",
       "status": "alive",
       "notes": ""
     },
@@ -1765,7 +1765,7 @@
       "lang": "en",
       "dr": 7,
       "monthly_traffic": "245",
-      "pricing": "Paid — € 14,99",
+      "pricing": "Paid \u2014 \u20ac 14,99",
       "status": "alive",
       "notes": ""
     },
@@ -1776,7 +1776,7 @@
       "lang": "en",
       "dr": 6,
       "monthly_traffic": "1K",
-      "pricing": "Paid — $1 $4.79 / month, $47.79 $59 / annual, $97.79 / ∞",
+      "pricing": "Paid \u2014 $1\u00a0$4.79\u00a0/\u00a0month, $47.79\u00a0$59\u00a0/\u00a0annual, $97.79 / \u221e",
       "status": "alive",
       "notes": ""
     },
@@ -1787,7 +1787,7 @@
       "lang": "en",
       "dr": 5,
       "monthly_traffic": "",
-      "pricing": "Paid — $69.99",
+      "pricing": "Paid \u2014 $69.99",
       "status": "alive",
       "notes": ""
     },
@@ -1820,7 +1820,7 @@
       "lang": "en",
       "dr": 3.1,
       "monthly_traffic": "2300",
-      "pricing": "Paid — $1.99 /month, $19.99 /year",
+      "pricing": "Paid \u2014 $1.99\u00a0/month, $19.99\u00a0/year",
       "status": "alive",
       "notes": ""
     },
@@ -1864,7 +1864,7 @@
       "lang": "en",
       "dr": 2,
       "monthly_traffic": "1k",
-      "pricing": "Paid — Annual: $34.99, Monthly: $3.99",
+      "pricing": "Paid \u2014 Annual: $34.99, Monthly: $3.99",
       "status": "alive",
       "notes": ""
     },
@@ -1897,7 +1897,7 @@
       "lang": "en",
       "dr": 1,
       "monthly_traffic": "",
-      "pricing": "Paid — $0.99",
+      "pricing": "Paid \u2014 $0.99",
       "status": "alive",
       "notes": ""
     },
@@ -2991,7 +2991,7 @@
       "notes": ""
     },
     {
-      "name": "工具达人AI导航",
+      "name": "\u5de5\u5177\u8fbe\u4ebaAI\u5bfc\u822a",
       "submit_url": "http://toolsdar.mikecrm.com/nix44in",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3002,7 +3002,7 @@
       "notes": ""
     },
     {
-      "name": "深度AI导航",
+      "name": "\u6df1\u5ea6AI\u5bfc\u822a",
       "submit_url": "https://www.deepdhai.com/submit",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3035,7 +3035,7 @@
       "notes": ""
     },
     {
-      "name": "AIGC工具导航",
+      "name": "AIGC\u5de5\u5177\u5bfc\u822a",
       "submit_url": "https://www.aigc.cn/submit",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3046,7 +3046,7 @@
       "notes": ""
     },
     {
-      "name": "AIGC便利店",
+      "name": "AIGC\u4fbf\u5229\u5e97",
       "submit_url": "https://aigclist.com/submit-ai-tools-free/",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3057,7 +3057,7 @@
       "notes": "4000+ AI tools"
     },
     {
-      "name": "海外导航网",
+      "name": "\u6d77\u5916\u5bfc\u822a\u7f51",
       "submit_url": "https://www.hhlink.com/%E6%8F%90%E4%BA%A4%E6%96%B0%E7%BD%91%E7%AB%99",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3068,7 +3068,7 @@
       "notes": ""
     },
     {
-      "name": "智鹭AI",
+      "name": "\u667a\u9e6dAI",
       "submit_url": "https://www.aiheron.com/promote",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3079,7 +3079,7 @@
       "notes": "8187+ products, 24h review"
     },
     {
-      "name": "老北鼻AI导航",
+      "name": "\u8001\u5317\u9f3bAI\u5bfc\u822a",
       "submit_url": "https://lbbai.com/contribute",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3090,7 +3090,7 @@
       "notes": ""
     },
     {
-      "name": "AI工具箱 (ailookme)",
+      "name": "AI\u5de5\u5177\u7bb1 (ailookme)",
       "submit_url": "https://www.ailookme.com/%e7%bd%91%e5%9d%80%e6%8f%90%e4%ba%a4",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3101,7 +3101,7 @@
       "notes": ""
     },
     {
-      "name": "AI导航网 (aiopenminds)",
+      "name": "AI\u5bfc\u822a\u7f51 (aiopenminds)",
       "submit_url": "https://jinshuju.net/f/BhEFyJ",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -3109,7 +3109,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "金数据 form"
+      "notes": "\u91d1\u6570\u636e form"
     },
     {
       "name": "ABABTOOLS",
@@ -3123,7 +3123,7 @@
       "notes": "Free developer product listing"
     },
     {
-      "name": "新趣集",
+      "name": "\u65b0\u8da3\u96c6",
       "submit_url": "https://xinquji.com/",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3145,7 +3145,7 @@
       "notes": ""
     },
     {
-      "name": "挖互联网",
+      "name": "\u6316\u4e92\u8054\u7f51",
       "submit_url": "https://tigg.cc/share",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3156,7 +3156,7 @@
       "notes": "Free innovative tools only"
     },
     {
-      "name": "线圈",
+      "name": "\u7ebf\u5708",
       "submit_url": "https://xquan.net/help?tab=submit-guide",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3167,7 +3167,7 @@
       "notes": ""
     },
     {
-      "name": "Solo 社区",
+      "name": "Solo \u793e\u533a",
       "submit_url": "https://solo.xin/product",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3178,7 +3178,7 @@
       "notes": ""
     },
     {
-      "name": "名站在线",
+      "name": "\u540d\u7ad9\u5728\u7ebf",
       "submit_url": "http://www.fwol.cn/infos_add.php",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3189,7 +3189,7 @@
       "notes": ""
     },
     {
-      "name": "63243网址导航",
+      "name": "63243\u7f51\u5740\u5bfc\u822a",
       "submit_url": "https://www.63243.com/about/add.html",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3200,7 +3200,7 @@
       "notes": ""
     },
     {
-      "name": "小木屋",
+      "name": "\u5c0f\u6728\u5c4b",
       "submit_url": "https://wechalet.cn/appstore/add",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3211,7 +3211,7 @@
       "notes": ""
     },
     {
-      "name": "笛卡",
+      "name": "\u7b1b\u5361",
       "submit_url": "https://dizkaz.com/",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -3299,7 +3299,7 @@
       "notes": ""
     },
     {
-      "name": "即刻",
+      "name": "\u5373\u523b",
       "submit_url": "https://web.okjike.com/",
       "category": "Communities & Forums",
       "lang": "zh",
@@ -3332,7 +3332,7 @@
       "notes": ""
     },
     {
-      "name": "掘金",
+      "name": "\u6398\u91d1",
       "submit_url": "https://juejin.cn/",
       "category": "Communities & Forums",
       "lang": "zh",
@@ -3354,7 +3354,7 @@
       "notes": ""
     },
     {
-      "name": "中国独立开发者项目列表",
+      "name": "\u4e2d\u56fd\u72ec\u7acb\u5f00\u53d1\u8005\u9879\u76ee\u5217\u8868",
       "submit_url": "https://github.com/1c7/chinese-independent-developer/issues",
       "category": "GitHub Awesome Lists",
       "lang": "zh",
@@ -3376,7 +3376,7 @@
       "notes": ""
     },
     {
-      "name": "科技爱好者周刊",
+      "name": "\u79d1\u6280\u7231\u597d\u8005\u5468\u520a",
       "submit_url": "https://github.com/ruanyf/weekly/issues",
       "category": "GitHub Awesome Lists",
       "lang": "zh",
@@ -3387,7 +3387,7 @@
       "notes": "Ruanyifeng's weekly, high influence"
     },
     {
-      "name": "独立开发变现周刊",
+      "name": "\u72ec\u7acb\u5f00\u53d1\u53d8\u73b0\u5468\u520a",
       "submit_url": "https://github.com/ljinkai/weekly/issues",
       "category": "GitHub Awesome Lists",
       "lang": "zh",
@@ -3527,7 +3527,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "提交初创企业产品获取曝光和外链"
+      "notes": "\u63d0\u4ea4\u521d\u521b\u4f01\u4e1a\u4ea7\u54c1\u83b7\u53d6\u66dd\u5149\u548c\u5916\u94fe"
     },
     {
       "name": "About.me",
@@ -3538,7 +3538,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "alive",
-      "notes": "个人主页平台"
+      "notes": "\u4e2a\u4eba\u4e3b\u9875\u5e73\u53f0"
     },
     {
       "name": "SlideShare",
@@ -3549,7 +3549,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "unreachable",
-      "notes": "上传演示文稿,在描述中添加官网链接"
+      "notes": "\u4e0a\u4f20\u6f14\u793a\u6587\u7a3f,\u5728\u63cf\u8ff0\u4e2d\u6dfb\u52a0\u5b98\u7f51\u94fe\u63a5"
     },
     {
       "name": "Clutch",
@@ -3560,7 +3560,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "dead_403",
-      "notes": "B2B 评价平台,提交公司信息"
+      "notes": "B2B \u8bc4\u4ef7\u5e73\u53f0,\u63d0\u4ea4\u516c\u53f8\u4fe1\u606f"
     },
     {
       "name": "Serchen",
@@ -3569,7 +3569,7 @@
       "lang": "en",
       "dr": 71,
       "monthly_traffic": "129000",
-      "pricing": "Paid — $9.99",
+      "pricing": "Paid \u2014 $9.99",
       "status": "dead_403",
       "notes": ""
     },
@@ -3580,7 +3580,7 @@
       "lang": "en",
       "dr": 64,
       "monthly_traffic": "340K",
-      "pricing": "Paid — $ 99",
+      "pricing": "Paid \u2014 $ 99",
       "status": "dead_403",
       "notes": ""
     },
@@ -3591,7 +3591,7 @@
       "lang": "en",
       "dr": 58,
       "monthly_traffic": "2M",
-      "pricing": "Paid — Fast Track $45, Boosted $229",
+      "pricing": "Paid \u2014 Fast Track $45, Boosted $229",
       "status": "dead_403",
       "notes": ""
     },
@@ -3602,7 +3602,7 @@
       "lang": "en",
       "dr": 53,
       "monthly_traffic": "922k",
-      "pricing": "Paid — $79.99",
+      "pricing": "Paid \u2014 $79.99",
       "status": "dead_403",
       "notes": ""
     },
@@ -3635,7 +3635,7 @@
       "lang": "en",
       "dr": 38,
       "monthly_traffic": "100",
-      "pricing": "Paid — Submit Listing $50, Submit Premium Listing $300",
+      "pricing": "Paid \u2014 Submit Listing $50, Submit Premium Listing\u00a0$300",
       "status": "dead_520",
       "notes": ""
     },
@@ -3657,7 +3657,7 @@
       "lang": "en",
       "dr": 31,
       "monthly_traffic": "4K",
-      "pricing": "Paid — $99",
+      "pricing": "Paid \u2014 $99",
       "status": "dead_429",
       "notes": ""
     },
@@ -3723,7 +3723,7 @@
       "lang": "en",
       "dr": 23,
       "monthly_traffic": "",
-      "pricing": "Paid — Summer Discount$99",
+      "pricing": "Paid \u2014 Summer Discount$99",
       "status": "dead_402",
       "notes": ""
     },
@@ -3778,7 +3778,7 @@
       "lang": "en",
       "dr": 14,
       "monthly_traffic": "15K",
-      "pricing": "Paid — $29",
+      "pricing": "Paid \u2014 $29",
       "status": "unreachable",
       "notes": ""
     },
@@ -3811,7 +3811,7 @@
       "lang": "en",
       "dr": 6,
       "monthly_traffic": "",
-      "pricing": "Paid — €2.99",
+      "pricing": "Paid \u2014 \u20ac2.99",
       "status": "unreachable",
       "notes": ""
     },
@@ -3844,7 +3844,7 @@
       "lang": "en",
       "dr": 2.8,
       "monthly_traffic": "5800",
-      "pricing": "Paid — $49.99",
+      "pricing": "Paid \u2014 $49.99",
       "status": "unreachable",
       "notes": ""
     },
@@ -4080,7 +4080,7 @@
       "notes": ""
     },
     {
-      "name": "AI大师",
+      "name": "AI\u5927\u5e08",
       "submit_url": "https://www.aidashi.cn/sl",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4091,7 +4091,7 @@
       "notes": ""
     },
     {
-      "name": "AI智式",
+      "name": "AI\u667a\u5f0f",
       "submit_url": "https://aiwaytools.com/%e7%bd%91%e5%9d%80%e6%8f%90%e4%ba%a4/",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4102,7 +4102,7 @@
       "notes": ""
     },
     {
-      "name": "AI工具箱 (aitool123)",
+      "name": "AI\u5de5\u5177\u7bb1 (aitool123)",
       "submit_url": "https://www.aitool123.cc/%E6%8F%90%E4%BA%A4%E6%94%B6%E5%BD%95/",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4113,7 +4113,7 @@
       "notes": ""
     },
     {
-      "name": "映技派",
+      "name": "\u6620\u6280\u6d3e",
       "submit_url": "https://www.yjpoo.com/submit-ai-tool/",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4124,7 +4124,7 @@
       "notes": ""
     },
     {
-      "name": "懂AI",
+      "name": "\u61c2AI",
       "submit_url": "https://www.dongaiapp.com/sub",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4135,7 +4135,7 @@
       "notes": ""
     },
     {
-      "name": "南城FE AI导航",
+      "name": "\u5357\u57ceFE AI\u5bfc\u822a",
       "submit_url": "https://nancheng.fun/contribute",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4157,7 +4157,7 @@
       "notes": ""
     },
     {
-      "name": "未来百科",
+      "name": "\u672a\u6765\u767e\u79d1",
       "submit_url": "https://nav.6aiq.com/contribute",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4168,7 +4168,7 @@
       "notes": ""
     },
     {
-      "name": "123AI导航",
+      "name": "123AI\u5bfc\u822a",
       "submit_url": "https://www.fsl123.com/contribute",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4179,7 +4179,7 @@
       "notes": ""
     },
     {
-      "name": "AI导航网 (94kan)",
+      "name": "AI\u5bfc\u822a\u7f51 (94kan)",
       "submit_url": "https://ai.94kan.cn/submit",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4190,7 +4190,7 @@
       "notes": ""
     },
     {
-      "name": "知否Box AI导航",
+      "name": "\u77e5\u5426Box AI\u5bfc\u822a",
       "submit_url": "https://www.zhifoubox.com/submission",
       "category": "Chinese AI Directories",
       "lang": "zh",
@@ -4201,7 +4201,7 @@
       "notes": ""
     },
     {
-      "name": "一网一匠",
+      "name": "\u4e00\u7f51\u4e00\u5320",
       "submit_url": "https://ywyj.cn/",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -4212,7 +4212,7 @@
       "notes": ""
     },
     {
-      "name": "电商导航网",
+      "name": "\u7535\u5546\u5bfc\u822a\u7f51",
       "submit_url": "https://www.dianshangdaohang.cn/shoulu/",
       "category": "Chinese General Directories",
       "lang": "zh",
@@ -4231,7 +4231,7 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "dead_403",
-      "notes": "提交供应商资料获取外链"
+      "notes": "\u63d0\u4ea4\u4f9b\u5e94\u5546\u8d44\u6599\u83b7\u53d6\u5916\u94fe"
     },
     {
       "name": "Hashnode",
@@ -4242,7 +4242,18 @@
       "monthly_traffic": "",
       "pricing": "Free",
       "status": "unreachable",
-      "notes": "技术博客平台,可发布文章获取外链"
+      "notes": "\u6280\u672f\u535a\u5ba2\u5e73\u53f0,\u53ef\u53d1\u5e03\u6587\u7ae0\u83b7\u53d6\u5916\u94fe"
+    },
+    {
+      "name": "RankInPublic",
+      "submit_url": "https://rankinpublic.xyz/api/agent/submit",
+      "category": "Startup & Product Directories",
+      "lang": "en",
+      "dr": 55,
+      "monthly_traffic": "15K+",
+      "pricing": "Free",
+      "status": "alive",
+      "notes": "Keyless Agent API (POST /api/agent/submit), Remote MCP (/api/mcp), /llms.txt. Instant free listing; free dofollow via badge or social post."
     }
   ]
 }
